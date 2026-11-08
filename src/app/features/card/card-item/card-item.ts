@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
 
@@ -8,4 +8,9 @@ import { MatCardModule } from '@angular/material/card';
   styleUrl: './card-item.scss',
   templateUrl: './card-item.html',
 })
-export class CardItem {}
+export class CardItem {
+  catName = signal('Cat name');
+  catImage = signal('https:');
+  catDescription = signal('Description about the cat');
+  catBreedInfo = signal('Cat breed info');
+}

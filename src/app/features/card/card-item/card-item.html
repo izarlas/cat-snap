@@ -1,17 +1,18 @@
 <mat-card class="example-card" appearance="outlined">
   <mat-card-header>
     <div mat-card-avatar class="example-header-image"></div>
-    <mat-card-title>Shiba Inu</mat-card-title>
-    <mat-card-subtitle>Dog Breed</mat-card-subtitle>
+    <mat-card-title> {{ catName() }} </mat-card-title>
+    <mat-card-subtitle> {{ catBreedInfo() }} </mat-card-subtitle>
   </mat-card-header>
   <!-- Todo replace image url -->
+  <!-- {{ catImage() }} -->
   <img
     mat-card-image
     src="https://material.angular.dev/assets/img/examples/shiba2.jpg"
     alt="Photo of a Shiba Inu"
   />
   <mat-card-content>
-    <p>Description about the cat</p>
+    <p>{{ catDescription() }}</p>
   </mat-card-content>
   <!-- Update buttons -->
   <mat-card-actions>
