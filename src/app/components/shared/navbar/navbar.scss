@@ -1,6 +1,7 @@
+@use 'abstracts/variables' as *;
+
 .navbar {
-  background-color: rgb(153, 139, 236);
-  width: 100%;
+  background-color: $coreBackgroundColor;
   display: flex;
 }
 

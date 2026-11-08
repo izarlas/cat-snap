@@ -28,7 +28,10 @@
                 "input": "public"
               }
             ],
-            "styles": ["src/tailwind.css", "src/material-theme.scss", "src/styles.scss"]
+            "styles": ["src/tailwind.css", "src/material-theme.scss", "src/styles.scss"],
+            "stylePreprocessorOptions": {
+              "includePaths": ["src/styles"]
+            }
           },
           "configurations": {
             "production": {
