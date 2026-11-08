@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
-import { Navbar } from '../../shared/navbar/navbar';
-import { Footer } from '../../shared/footer/footer';
+import { Navbar } from '../../components/shared/navbar/navbar';
+import { Footer } from '../../components/shared/footer/footer';
 import { CardLayout } from '../card-layout/card-layout';
 
 @Component({
@@ -9,4 +9,4 @@ import { CardLayout } from '../card-layout/card-layout';
   styleUrl: './main-layout.scss',
   templateUrl: './main-layout.html',
 })
-export class MainLayout {}
+export default class MainLayout {}

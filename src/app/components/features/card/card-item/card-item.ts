@@ -1,7 +1,7 @@
 import { Component, input, InputSignal } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
-import { Cat } from '../../../types/Cat.interface';
+import { Cat } from '../../../../types/Cat.interface';
 
 @Component({
   imports: [MatButtonModule, MatCardModule],
