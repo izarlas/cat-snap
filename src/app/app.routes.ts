@@ -10,4 +10,8 @@ export const routes: Routes = [
     path: 'user-profile',
     loadComponent: () => import('./layout/user-layout/user-layout'),
   },
+  {
+    path: '**',
+    loadComponent: () => import('./layout/not-found/not-found'),
+  },
 ];

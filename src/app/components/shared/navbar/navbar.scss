@@ -1,5 +1,18 @@
 .navbar {
-  background-color: red;
+  background-color: rgb(153, 139, 236);
   width: 100%;
   display: flex;
+}
+
+.menu-items-container {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 1rem;
+  font-weight: bold;
+  font-size: 1.4rem;
+
+  :hover {
+    cursor: pointer;
+    color: rgb(80, 80, 80);
+  }
 }
