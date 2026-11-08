@@ -1,6 +1,7 @@
-import { Component, signal } from '@angular/core';
+import { Component, input, InputSignal } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
+import { Cat } from '../../../types/Cat.interface';
 
 @Component({
   imports: [MatButtonModule, MatCardModule],
@@ -9,8 +10,5 @@ import { MatCardModule } from '@angular/material/card';
   templateUrl: './card-item.html',
 })
 export class CardItem {
-  catName = signal('Cat name');
-  catImage = signal('https:');
-  catDescription = signal('Description about the cat');
-  catBreedInfo = signal('Cat breed info');
+  readonly cat: InputSignal<Cat> = input.required<Cat>();
 }

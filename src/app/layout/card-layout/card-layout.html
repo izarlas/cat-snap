@@ -1,3 +1,7 @@
 <div class="grid grid-cols-6 gap-2 p-2">
-  <app-card-item class="aspect-square" />
+  @for (cat of cats(); track cat.id) {
+    <app-card-item class="aspect-square" [cat]="cat" />
+  } @empty {
+    <p>No cats found!</p>
+  }
 </div>
