@@ -1,6 +1,6 @@
-<div class="grid grid-cols-6 gap-2 p-2">
+<div class="grid grid-cols-6 auto-rows-fr gap-2 p-2">
   @for (cat of cats(); track cat.id) {
-    <app-card-item class="aspect-square" [cat]="cat" />
+    <app-card-item class="block h-full" [cat]="cat" />
   } @empty {
     <p>No cats found!</p>
   }

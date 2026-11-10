@@ -1,6 +1,6 @@
 import { Component, inject, Signal } from '@angular/core';
 import { Cat } from '../../types/Cat.interface';
-import { CatsService } from '../../services/cats-service';
+import { CatsService } from '../../services/cats.service';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { CardItem } from '../../components/features/card/card-item/card-item';
 

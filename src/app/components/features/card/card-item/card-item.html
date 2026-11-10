@@ -1,11 +1,22 @@
-<mat-card class="example-card" appearance="outlined">
-  <mat-card-header>
+<mat-card class="h-full p-3" appearance="outlined">
+  <mat-card-header class="p-0!">
     <mat-card-title> {{ cat().name }} </mat-card-title>
-    <mat-card-subtitle> {{ cat().breed }} </mat-card-subtitle>
-    <mat-card-subtitle> {{ cat().age }} years old </mat-card-subtitle>
+    <mat-card-subtitle> {{ cat().origin }} </mat-card-subtitle>
+    <mat-card-subtitle> {{ cat().lifeSpan }} years </mat-card-subtitle>
   </mat-card-header>
-  <img mat-card-image [src]="cat().image" [alt]="cat().name" />
-  <mat-card-content>
-    <p>{{ cat().description }}</p>
+
+  @if (cat().imageUrl; as imageUrl) {
+    <div class="flex h-56 items-center justify-center rounded-md">
+      <img
+        mat-card-image
+        [src]="imageUrl"
+        [alt]="cat().name"
+        class="h-[90%] w-full rounded object-cover"
+      />
+    </div>
+  }
+
+  <mat-card-content class="p-0!">
+    <div class="flex">{{ cat().description }}</div>
   </mat-card-content>
 </mat-card>
