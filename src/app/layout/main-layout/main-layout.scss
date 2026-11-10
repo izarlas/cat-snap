@@ -2,5 +2,10 @@
   display: flex;
   flex-flow: column;
   width: 100%;
-  min-height: 100dvh;
+  height: 100dvh;
+}
+
+.layout-content {
+  flex: 1;
+  overflow-y: auto;
 }
