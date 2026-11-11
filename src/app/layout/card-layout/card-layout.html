@@ -1,7 +1,11 @@
 <div class="grid grid-cols-6 auto-rows-fr gap-2 p-2">
-  @for (cat of catsStore.cats(); track cat.id) {
-    <app-card-item class="block h-full" [cat]="cat" />
-  } @empty {
-    <p>No cats found!</p>
+  @if (catsStore.isLoading() && !catsStore.error()) {
+    <app-loading class="flex justify-center col-span-full" />
+  } @else if (!catsStore.isLoading() && catsStore.error()) {
+    <p>{{ catsStore.error() }}</p>
+  } @else {
+    @for (cat of catsStore.cats(); track cat.id) {
+      <app-card-item class="block h-full" [cat]="cat" />
+    }
   }
 </div>
