@@ -13,11 +13,7 @@ export class CatsService {
 
   getCats(): Observable<Cat[]> {
     return this.httpClient
-      .get<CatBreedResponse[]>(CATS_API_URL, {
-        headers: {
-          'x-api-key': import.meta.env.NG_APP_CATS_API_KEY,
-        },
-      })
+      .get<CatBreedResponse[]>(CATS_API_URL)
       .pipe(map((catResponses) => catResponses.map((catResponse) => this.mapToCat(catResponse))));
   }
 
