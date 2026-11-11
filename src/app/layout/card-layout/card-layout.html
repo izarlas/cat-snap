@@ -1,5 +1,5 @@
 <div class="grid grid-cols-6 auto-rows-fr gap-2 p-2">
-  @for (cat of cats(); track cat.id) {
+  @for (cat of catsStore.cats(); track cat.id) {
     <app-card-item class="block h-full" [cat]="cat" />
   } @empty {
     <p>No cats found!</p>

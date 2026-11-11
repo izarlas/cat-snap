@@ -1,0 +1,9 @@
+@use 'abstracts/mixins' as *;
+
+.layout-container {
+  @include layout-container;
+}
+
+.layout-content {
+  @include layout-content;
+}

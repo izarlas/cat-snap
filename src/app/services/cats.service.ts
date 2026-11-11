@@ -1,6 +1,6 @@
-import { HttpClient, HttpErrorResponse } from '@angular/common/http';
+import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
-import { catchError, map, Observable, of } from 'rxjs';
+import { map, Observable } from 'rxjs';
 import { Cat } from '../types/Cat.interface';
 import { CatBreedResponse } from '../types/CatBreedResponse.interface';
 
@@ -18,14 +18,7 @@ export class CatsService {
           'x-api-key': import.meta.env.NG_APP_CATS_API_KEY,
         },
       })
-      .pipe(
-        map((catResponse) => catResponse.map((catResponse) => this.mapToCat(catResponse))),
-        catchError((error: HttpErrorResponse) => {
-          console.error('Failed to load cats', error);
-
-          return of([]);
-        }),
-      );
+      .pipe(map((catResponses) => catResponses.map((catResponse) => this.mapToCat(catResponse))));
   }
 
   private mapToCat(breed: CatBreedResponse): Cat {

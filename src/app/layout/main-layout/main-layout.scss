@@ -1,11 +1,9 @@
+@use 'abstracts/mixins' as *;
+
 .layout-container {
-  display: flex;
-  flex-flow: column;
-  width: 100%;
-  height: 100dvh;
+  @include layout-container;
 }
 
 .layout-content {
-  flex: 1;
-  overflow-y: auto;
+  @include layout-content;
 }
